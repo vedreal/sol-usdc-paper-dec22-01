@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Local validation harness for the hourly SOL/USDC paper bot.
+# Drives main.Bot through a next-bar-open fills simulator versus buy-and-hold.
 """Local validation: drive main.Bot end-to-end through a fills simulator.
 
 Fill model mirrors the kit description: orders decided on bar k fill at bar
