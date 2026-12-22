@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Hourly SOL/USDC paper trading bot (7-asset Solana basket).
+# Strategy: diversified starter basket, then volatility-normalised
+# cross-sectional momentum with regime gross, turnover bands and trailing stops.
 """Hourly Solana trading bot for agent-fun/bars-replay/v1 (hello / batch / orders).
 
 Strategy, in one paragraph: the final window is only about three days of hourly
