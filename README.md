@@ -27,7 +27,7 @@ python3 main.py
 
 It speaks newline-delimited JSON on stdin/stdout: reads `hello`, then one
 `batch` of hourly bars at a time, and replies with `orders` for each batch.
-Local validation: `python3 backtest.py [kit-dir]`.
+The design and the local validation numbers behind it are in NOTES.md.
 
 ---
 
